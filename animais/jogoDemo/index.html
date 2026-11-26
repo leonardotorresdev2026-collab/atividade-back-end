@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre seu pet no meu Pet Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="cabecalho">
+            <span class="icone" aria-hidden="true">🐾</span>
+            <p class="identificacao">meu pet shop</p>
+            <h1>Cadastro de pets</h1>
+            <p class="descricao">Preencha os dados do pet e do tutor.</p>
+        </header>
+
+        <form id="formAnimal">
+            <div class="campo">
+                <label for="name">nome do pet</label>
+                <input type="text" id="name" name="name" placeholder="Ex.: Luna" required>
+            </div>
+
+            <div class="campo">
+                <label for="type">Tipo de animal</label>
+                <input type="text" id="type" name="type" placeholder="Ex.: Cachorro ou gato" required>
+            </div>
+
+            <div class="campo">
+                <label for="idade">Idade (anos)</label>
+                <input type="number" id="idade" name="idade" min="0" step="0.1" placeholder="Ex.: 2" required>
+            </div>
+
+            <div class="campo">
+                <label for="raça">Raça</label>
+                <input type="text" id="raça" name="raça" placeholder="Ex.: Salsichinha" required>
+            </div>
+
+            <div class="campo">
+                <label for="sex">Sexo</label>
+                <select id="sex" name="sex" required>
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="Macho">Macho</option>
+                    <option value="Fêmea">Fêmea</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="tutorName">Nome do tutor</label>
+                <input type="text" id="tutorName" name="tutorName" placeholder="Ex.: Leonardo bersi" required>
+            </div>
+
+            <div class="campo">
+                <label for="thumbnail">Foto do pet</label>
+                <input type="file" id="thumbnail" name="thumbnail" accept="image/*" required>
+            </div>
+
+            <button type="submit">Cadastrar pet</button>
+            <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
