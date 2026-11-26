@@ -6,7 +6,7 @@ form.addEventListener("submit", async function(event) {
 
     const botao = form.querySelector('button[type="submit"]');
     botao.disabled = true;
-    mensagem.textContent = "Cadastrando...";
+    mensagem.textContent = "cadastrando";
     mensagem.className = "mensagem";
 
     try {
@@ -16,14 +16,14 @@ form.addEventListener("submit", async function(event) {
         });
 
         if (!response.ok) {
-            throw new Error(`Não foi possível cadastrar o pet (HTTP ${response.status}).`);
+            throw new Error(`nao foi possível cadastrar o pet (HTTP ${response.status}).`);
         }
 
         form.reset();
-        mensagem.textContent = "Pet cadastrado com sucesso!";
+        mensagem.textContent = "pet cadastrado com sucesso";
         mensagem.classList.add("sucesso");
     } catch (error) {
-        mensagem.textContent = `Erro ao cadastrar: ${error.message}`;
+        mensagem.textContent = `erro ao cadastrar: ${error.message}`;
         mensagem.classList.add("erro");
     } finally {
         botao.disabled = false;
